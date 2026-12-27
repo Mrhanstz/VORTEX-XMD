@@ -1,31 +1,27 @@
 {
-  "name": "Vortex",
-  "description": "A simple yet complicated WhatsApp bot, Devpeacemaker",
+  "name": "VORTEX-XMD_V3",
+  "description": "Best Whatsapp bot made by Hans Tz",
+  "logo": "https://raw.githubusercontent.com/dogohanstech/urls/refs/heads/main/HansTz.png",
   "keywords": [
-    "bot",
-    "whatsapp",
-    "peace",
-    "whatsapp-stickers",
-    "anime",
-    "whatsapp-bot",
-    "whatsapp-sticker-bot",
-    "whatsapp-botto",
-    "baileys",
-    "baileys-md",
-    "md-bot"
+    "whatsapp bot"
   ],
-  "website": "https://github.com/Mrhanstz/VORTEX-XMD*#readme",
-  "repository": "https://github.com/Mrhanstz/VORTEX-XMD",
-  "logo": "https://files.catbox.moe/5knrbl.jpg",
-  "success_url": "/",
+  "repository": "",
+  "stack": "heroku-24",
   "env": {
     "SESSION_ID": {
-      "description": "Paste your Session ID after pairing the bot (required for authentication)",
-      "required": true
+      "description": "Paste here session id that you have scanned",
+      "required": true,
+      "value": ""
     },
     "OWNER_NUMBER": {
-      "description": "255760774888",
-      "required": true
+      "description": "Your WhatsApp number with country code, no + or spaces (e.g. 255753668403)",
+      "required": true,
+      "value": ""
+    },
+    "OWNER_NAME": {
+      "description": "Your display name as bot owner",
+      "required": false,
+      "value": ""
     }
   },
   "buildpacks": [
@@ -33,13 +29,13 @@
       "url": "heroku/nodejs"
     },
     {
-      "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
+      "url": "https://github.com/DuckyTeam/heroku-buildpack-imagemagick.git"
     },
     {
-      "url": "https://github.com/heroku/heroku-buildpack-activestorage-preview"
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"
+    },
+    {
+      "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
     }
-  ],
-  "addons": [
-    "heroku-postgresql"
   ]
 }
